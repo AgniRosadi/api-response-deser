@@ -1,0 +1,16 @@
+# default profile (real)
+payment:
+  url: https://upstream-server.com/api/payment
+
+---
+
+spring:
+  config:
+    activate:
+      on-profile: mock   # ✅ cara baru
+payment:
+  url: http://mock-server/payment
+mock:
+  mode: app-error         # success | error | text
+server:
+  port: 9090
